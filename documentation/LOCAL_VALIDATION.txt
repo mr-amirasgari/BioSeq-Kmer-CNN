@@ -1,0 +1,7 @@
+Notebook JSON, code syntax, cleared outputs and credential-pattern checks: PASS [29, 14, 18]
+138 historical result/publication artifact checksums: PASS
+9 PNG files (300 dpi) and 9 PDF headers: PASS
+DNA and protein k-mer numerical smoke tests: PASS
+Paired cluster statistics synthetic smoke test: PASS
+30 recorded evaluations and paired score consistency: PASS
+Full data/model/GPU reproduction: NOT RUN (external binary evidence required).

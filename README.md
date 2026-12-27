@@ -41,7 +41,7 @@ Macro-F1 for the primary seed-42 comparison:
 
 ## Repository structure
 
-- notebooks: original exported research notebook source
+- notebooks: documented, output-cleared reviewer notebooks (revision 1.0.1)
 - results: recorded experimental results
 - publication: figures and tables
 - manifests: artifact checksums and audit metadata
@@ -53,14 +53,16 @@ Large datasets, checkpoints, predictions and additional
 evidence are distributed through the private Release
 v1.0.0.
 
-## Status
+## Reviewer workflow
 
-Computational evidence validated.
-Manuscript preparation and final notebook cleanup pending.
+Source revision **1.0.1**; frozen evidence remains **1.0.0**.
 
-The exported notebooks preserve the original research
-workflow, including historical troubleshooting cells.
-A clean end-to-end rerun has not yet been certified.
+Read [reproducibility instructions](documentation/REPRODUCIBILITY.md). Attach the original trusted private research evidence ZIP as a Kaggle input and run each notebook in default **verify** mode. Notebook 03 requires CUDA. Optional rebuild and retrain modes use separate candidate outputs and do not overwrite the historical evidence.
 
-Dataset redistribution permissions must be reviewed
-before making this repository public.
+Run the offline source checks with: **python scripts/verify_repository.py**.
+
+The recorded primary CNN comparison uses seed 42. The classical comparator is selected by validation Macro-F1 (XGBoost for Promoter and Pfam50, Logistic Regression for Enhancer). Paired tests support CNN improvements on Enhancer and Pfam50, but not Promoter.
+
+This revision passed local source checks, 138 historical result/publication checksums, and synthetic k-mer/statistics tests. A clean Kaggle run of the revised notebooks has **not** been executed or certified. Dataset weights, matrices and prediction arrays are in the private historical release, not this source archive.
+
+Review data redistribution permissions and journal blind-review rules before sharing the repository or release publicly.

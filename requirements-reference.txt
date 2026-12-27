@@ -1,0 +1,14 @@
+# Historical environment reference; not fully locked.
+# CUDA-compatible torch installation depends on Kaggle GPU runtime.
+numpy==2.1.3
+pandas==2.3.3
+scipy==1.16.3
+scikit-learn==1.6.1
+xgboost==3.4.1
+torch==2.11.0
+pyarrow
+joblib
+threadpoolctl
+matplotlib
+Pillow
+requests
