@@ -1,0 +1,2 @@
+dataset,model,run_id,seed,parameters,learning_rate,weight_decay,batch_size,dropout,branch_channels,hidden_channels,kernels,best_epoch,epochs_completed,total_seconds,train_seconds,loss,accuracy,balanced_accuracy,macro_f1,mcc,macro_precision,macro_recall
+Enhancer,BioSeqCNN,enhancer_C1_Regularized_seed2026,2026,146018,0.001,0.01,128,0.5,32,128,"(3, 5, 7)",10,15,165.724852843,142.31429369100078,0.3813737753950854,0.8507462686567164,0.8358333082595859,0.8351268889623935,0.6702724515076389,0.8344405901683194,0.8358333082595859

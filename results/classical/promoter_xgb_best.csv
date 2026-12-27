@@ -1,0 +1,2 @@
+dataset,model,stage,k,features,subsample,colsample_bytree,max_bin,tree_method,random_state,n_jobs,verbosity,n_estimators,max_depth,learning_rate,preparation_seconds,train_seconds,predict_seconds,accuracy,balanced_accuracy,macro_f1,mcc,macro_precision,macro_recall
+Promoter,XGBoost,refinement,4,256,0.8,0.5,32,hist,42,4,0,120,5,0.08,0.11182701400048245,1.2606987890003438,0.010104503000547993,0.814760147601476,0.8189493890403692,0.8146468525375528,0.6358906888768778,0.8169444605434965,0.8189493890403692

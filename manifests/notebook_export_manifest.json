@@ -1,0 +1,26 @@
+[
+  {
+    "notebook": "01_DNA_Protein_Data_Audit.ipynb",
+    "kaggle_source": "mramirasgari/01-dna-protein-data-audit",
+    "cells": 30,
+    "final_marker_found": true,
+    "size_bytes": 119487,
+    "sha256": "393e0308a1dd40e09ccd2b2d4df64e55bc315ad6a48f7a55701c5155b40c6720"
+  },
+  {
+    "notebook": "02_BioSeq_Kmer_Feature_Engineering.ipynb",
+    "kaggle_source": "mramirasgari/02-bioseq-kmer-feature-engineering",
+    "cells": 14,
+    "final_marker_found": true,
+    "size_bytes": 71585,
+    "sha256": "ec31145e97901b066708ccd1c8f664b85682f29eb53850a5bbb2c8de142280fa"
+  },
+  {
+    "notebook": "03_BioSeq_CNN_Experiments.ipynb",
+    "kaggle_source": "mramirasgari/03-bioseq-cnn-experiments",
+    "cells": 19,
+    "final_marker_found": true,
+    "size_bytes": 110235,
+    "sha256": "501b059aa28a3c1970337adf2dc0123ea257c7a0f1d031903739752f262da8d6"
+  }
+]

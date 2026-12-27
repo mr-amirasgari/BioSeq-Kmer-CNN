@@ -1,0 +1,2 @@
+dataset,model,k,C,features,converged,iterations,scaling_seconds,train_seconds,predict_seconds,accuracy,balanced_accuracy,macro_f1,mcc,macro_precision,macro_recall
+Pfam50,LogisticRegression,3,10.0,8000,True,11,0.10944372599999497,7.063140143999931,0.0837293539999564,0.9791262135922331,0.9799310784850338,0.9797550030491997,0.9786608946285386,0.981000047057453,0.9799310784850338

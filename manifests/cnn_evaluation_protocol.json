@@ -1,0 +1,18 @@
+{
+  "selection_metric": "macro_f1",
+  "selection_split": "dev",
+  "primary_seed": 42,
+  "stability_seeds": [
+    42,
+    123,
+    2024,
+    2025,
+    2026
+  ],
+  "test_used_for_model_selection": false,
+  "selected_runs": {
+    "Promoter": "promoter_pilot_seed42",
+    "Enhancer": "enhancer_C1_Regularized_seed42",
+    "Pfam50": "pfam50_C1_Regularized_seed42"
+  }
+}

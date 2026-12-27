@@ -1,0 +1,2 @@
+dataset,model,run_id,seed,parameters,learning_rate,weight_decay,batch_size,dropout,branch_channels,hidden_channels,kernels,best_epoch,epochs_completed,total_seconds,train_seconds,loss,accuracy,balanced_accuracy,macro_f1,mcc,macro_precision,macro_recall
+Promoter,BioSeqCNN,promoter_C3_Compact_seed42,42,37170,0.001,0.001,128,0.4,16,64,"(3, 5, 7)",7,12,17.320198025999957,15.471035439000161,0.43623256048087833,0.8092250922509225,0.8138957172787241,0.8091575031202756,0.6261458670116127,0.8122523064145497,0.8138957172787241

@@ -1,0 +1,2 @@
+dataset,model,run_id,seed,parameters,learning_rate,weight_decay,batch_size,dropout,branch_channels,hidden_channels,kernels,best_epoch,epochs_completed,total_seconds,train_seconds,loss,accuracy,balanced_accuracy,macro_f1,mcc,macro_precision,macro_recall
+Pfam50,BioSeqCNN,pfam50_C2_LowerLR_seed42,42,159890,0.0003,0.0001,128,0.3,32,128,"(3, 5, 7)",23,25,142.58442180999987,125.07735960400055,0.04283073897119497,0.9885436893203884,0.9880272975114568,0.9876831146690229,0.9882737335264337,0.9874833487789931,0.9880272975114568

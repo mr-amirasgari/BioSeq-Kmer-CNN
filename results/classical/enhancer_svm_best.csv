@@ -1,0 +1,2 @@
+dataset,model,k,C,features,converged,iterations,scaling_seconds,train_seconds,predict_seconds,accuracy,balanced_accuracy,macro_f1,mcc,macro_precision,macro_recall
+Enhancer,LinearSVM,6,0.01,4096,True,16,0.3628015270001015,32.907131332999825,0.022453516000041418,0.7878129039840169,0.7896029443673478,0.7748797346449918,0.558500193261769,0.7692673468452156,0.7896029443673478

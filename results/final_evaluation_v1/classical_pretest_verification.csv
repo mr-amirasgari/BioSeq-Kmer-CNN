@@ -1,0 +1,13 @@
+dataset,model,k,prediction_match
+Promoter,LogisticRegression,4,True
+Promoter,LinearSVM,4,True
+Promoter,RandomForest,2,True
+Promoter,XGBoost,4,True
+Enhancer,LogisticRegression,6,True
+Enhancer,LinearSVM,6,True
+Enhancer,RandomForest,6,True
+Enhancer,XGBoost,6,True
+Pfam50,LogisticRegression,3,True
+Pfam50,LinearSVM,3,True
+Pfam50,RandomForest,2,True
+Pfam50,XGBoost,2,True

@@ -1,0 +1,2 @@
+dataset,model,run_id,seed,parameters,learning_rate,weight_decay,batch_size,dropout,branch_channels,hidden_channels,kernels,best_epoch,epochs_completed,total_seconds,train_seconds,loss,accuracy,balanced_accuracy,macro_f1,mcc,macro_precision,macro_recall
+Promoter,BioSeqCNN,promoter_C2_LowerLR_seed42,42,146018,0.0003,0.0001,128,0.3,32,128,"(3, 5, 7)",7,12,22.93010506899998,19.982052041999737,0.42182753810367013,0.8059040590405904,0.8157963677403215,0.8055895493574319,0.638272682747275,0.8225116397446985,0.8157963677403215

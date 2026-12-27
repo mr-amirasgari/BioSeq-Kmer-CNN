@@ -1,0 +1,2 @@
+dataset,model,stage,k,features,max_features,n_estimators,max_depth,min_samples_leaf,train_seconds,predict_seconds,accuracy,balanced_accuracy,macro_f1,mcc,macro_precision,macro_recall
+Promoter,RandomForest,refinement,2,16,sqrt,150,32,2,14.582058486999813,0.07965964600043662,0.7933579335793358,0.7937060062887515,0.7924524405506028,0.5856881030023894,0.7919846263386366,0.7937060062887515

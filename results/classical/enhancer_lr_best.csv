@@ -1,0 +1,2 @@
+dataset,model,k,C,features,converged,iterations,scaling_seconds,train_seconds,predict_seconds,accuracy,balanced_accuracy,macro_f1,mcc,macro_precision,macro_recall
+Enhancer,LogisticRegression,6,0.1,4096,True,260,0.36299252399999204,21.545209252000063,0.015052486000058707,0.7882242331648842,0.7902806847016628,0.7753898742308114,0.5596822141717268,0.7697769756727912,0.7902806847016628

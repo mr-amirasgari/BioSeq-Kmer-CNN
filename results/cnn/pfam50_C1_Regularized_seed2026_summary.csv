@@ -1,0 +1,2 @@
+dataset,model,run_id,seed,parameters,learning_rate,weight_decay,batch_size,dropout,branch_channels,hidden_channels,kernels,best_epoch,epochs_completed,total_seconds,train_seconds,loss,accuracy,balanced_accuracy,macro_f1,mcc,macro_precision,macro_recall
+Pfam50,BioSeqCNN,pfam50_C1_Regularized_seed2026,2026,159890,0.001,0.01,128,0.5,32,128,"(3, 5, 7)",18,23,130.63564271999985,114.56769925099934,0.014671792957259991,0.9967961165048543,0.9963129570290975,0.996477791144305,0.9967202106670929,0.9966631923328398,0.9963129570290975

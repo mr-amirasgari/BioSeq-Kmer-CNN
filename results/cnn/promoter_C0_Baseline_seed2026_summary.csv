@@ -1,0 +1,2 @@
+dataset,model,run_id,seed,parameters,learning_rate,weight_decay,batch_size,dropout,branch_channels,hidden_channels,kernels,best_epoch,epochs_completed,total_seconds,train_seconds,loss,accuracy,balanced_accuracy,macro_f1,mcc,macro_precision,macro_recall
+Promoter,BioSeqCNN,promoter_C0_Baseline_seed2026,2026,146018,0.001,0.0001,128,0.3,32,128,"(3, 5, 7)",3,8,15.523916644999645,13.462303660000089,0.40207109741628366,0.8215867158671587,0.830601611449683,0.8214368880411939,0.6657732132632108,0.8351873948490138,0.830601611449683

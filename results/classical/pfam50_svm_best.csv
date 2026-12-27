@@ -1,0 +1,2 @@
+dataset,model,k,C,features,converged,iterations,scaling_seconds,train_seconds,predict_seconds,accuracy,balanced_accuracy,macro_f1,mcc,macro_precision,macro_recall
+Pfam50,LinearSVM,3,0.01,8000,True,871,0.11815908900007344,743.7313912569998,0.049492296000153146,0.9731067961165049,0.9766195802468391,0.9742769664192948,0.9725561567850769,0.9747250654531218,0.9766195802468391

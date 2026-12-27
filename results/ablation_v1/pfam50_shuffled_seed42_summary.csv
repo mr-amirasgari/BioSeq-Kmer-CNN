@@ -1,0 +1,2 @@
+dataset,model,run_id,seed,parameters,learning_rate,weight_decay,batch_size,dropout,branch_channels,hidden_channels,kernels,best_epoch,epochs_completed,total_seconds,train_seconds,loss,accuracy,balanced_accuracy,macro_f1,mcc,macro_precision,macro_recall
+Pfam50,BioSeqCNN,pfam50_shuffled_seed42,42,159890,0.001,0.01,128,0.5,32,128,"(3, 5, 7)",25,25,142.22115462200054,124.77482692000103,0.6588900808407802,0.7887378640776699,0.7899377049980076,0.7893909754194689,0.784024501136633,0.8012998663343016,0.7899377049980076
